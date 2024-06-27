@@ -30,7 +30,7 @@ The Jetpack Compose project is designed to allow users to manipulate event data 
 
 1. **Clone the Repository:**
     ```bash
-    git clone https://github.com/your-username/ComposeVmesnik.git
+    git clone https://github.com/StackUnderflowProject/ComposeVmesnik.git
     cd ComposeVmesnik
     ```
 
