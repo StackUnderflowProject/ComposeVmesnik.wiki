@@ -60,6 +60,6 @@ After user logs in via his username and password he can do the following tasks:
 
 Here  is a short video shoving usage of the tool:
 
-https://github.com/StackUnderflowProject/ComposeVmesnik/assets/135854030/d68be447-a045-4da7-9d9d-846908a66fa5
+[Video](https://github.com/StackUnderflowProject/ComposeVmesnik/assets/135854030/d68be447-a045-4da7-9d9d-846908a66fa5)
 
 
