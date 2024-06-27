@@ -26,6 +26,18 @@ The Jetpack Compose project is designed to allow users to manipulate event data 
 - Kotlin 1.9.20 or newer
 - [SportsWebApi](https://github.com/StackUnderflowProject/API)
 
+### OkHttp
+OkHttp is a modern and efficient HTTP client for Android and Java applications. It simplifies making network requests and managing responses, providing features like synchronous and asynchronous calls, connection pooling, caching, and interceptors for logging and modifying requests.
+
+Resources
+[OkHttp Documentation](https://github.com/square/okhttp)
+### Jetpack Compose
+
+Jetpack Compose is Android's modern toolkit for building native UIs. It uses a declarative approach, enabling developers to create UI components with less code and more intuitive Kotlin APIs. Compose offers real-time previews and supports advanced UI features like animations and state management.
+
+Resources
+[Jetpack Compose Documentation](https://developer.android.com/jetpack/compose/documentation)
+
 ### Installation
 
 1. **Clone the Repository:**
